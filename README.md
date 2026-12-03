@@ -7,7 +7,7 @@
 
 ```
 database/schema.sql      โครงสร้างฐานข้อมูล 9 ตาราง (import ผ่าน HeidiSQL หรือ auto-init ของ Docker)
-docker-compose.yml       MariaDB 11 (พอร์ต 3307)
+docker-compose.yml       MariaDB 11 (พอร์ต 3306)
 server/                  REST API (Express, ESM)
   src/index.js           จุดเริ่มเซิร์ฟเวอร์ + error handler
   src/db.js              connection pool ของ mysql2
